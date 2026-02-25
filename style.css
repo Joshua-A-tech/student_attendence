@@ -1,0 +1,17 @@
+.container{
+    display: flex;
+    
+}
+.aside{
+
+    flex: 1;
+    background-color: rgb(182, 5, 102);
+    text-decoration: none;
+    display: flex;
+    
+}
+.main {
+  /* Using shorthand 'background' to include position, size, and repeat */
+  background: url(download.jfif) center / cover no-repeat;
+  height: 400px;
+}
